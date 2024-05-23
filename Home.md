@@ -1,1 +1,1 @@
-Welcome to the Proto-Systems wiki! ![](blob:https://imgur.com/2b3840d9-5625-4b2f-9110-d2a8b6793fd5)
+Welcome to the Proto-Systems wiki! ![test](https://imgur.com/2b3840d9-5625-4b2f-9110-d2a8b6793fd5)
