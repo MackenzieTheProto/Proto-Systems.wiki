@@ -23,7 +23,7 @@ You can set the permission level as anything, this will not affect the plugin it
 
 `perm(user)` - Returns the permission level of the entered user as a string
 
-`configuser(user, item, newdata)` Change the data stored in an 
+`configuser(user, item, newdata)` Change the data stored in an [item](https://github.com/MackenzieTheProto/Proto-Systems/wiki/ProtoUsers#items)
 
 ### Returns
 | Code | Meaning |
