@@ -1,1 +1,5 @@
-Welcome to the Proto-Systems wiki! ![test](https://imgur.com/2b3840d9-5625-4b2f-9110-d2a8b6793fd5)
+
+![](https://github.com/MackenzieTheProto/Proto-Systems/assets/170647732/362d1d58-87c8-4ed9-8b37-d7333d5c8175)
+
+# Welcome to Protogen System's Wiki
+## Projects
